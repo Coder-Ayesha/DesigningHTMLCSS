@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+header{
+    background-color: black;
+    height: 62px;
+}
+header .logo{
+    color: white;
+    font-size: 24px;
+    padding-left: 50px;
+    padding-top: 20px;
+    float: left;
+
+}
+nav{
+    text-align: center;
+    padding-top: 20px;
+}
+
+nav ul li{
+    list-style: none;
+    display: inline-block;
+}
+nav ul li a{
+    color: rgb(255, 255, 255);
+    font-size:24px;
+    text-decoration: none;
+    padding: 8px 30px;
+}
+nav ul li a:hover{
+    background-color: white;
+    color: black;
+    border-radius: 20px;
+
+}
