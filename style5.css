@@ -1,0 +1,26 @@
+#container{
+    background-color: antiquewhite;
+    height: 100vh;
+    display: flex;
+    /* justify-content: center; */
+    /* justify-content: space-around; */
+    /* justify-content: space-between; */
+    justify-content: space-evenly;
+    /* justify-content: flex-end; */
+    /* align-items: flex-end; */
+    /* align-items: flex-start; */
+    align-items: center;
+    flex-direction: column;
+   
+
+}
+
+.box{
+    background-color: purple;
+    border: 2px solid black;
+    height: 180px;
+    width: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

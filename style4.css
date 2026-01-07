@@ -36,3 +36,10 @@ nav ul li a:hover{
     border-radius: 20px;
 
 }
+.banner{
+    background-image: url(img2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+
+}
